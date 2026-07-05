@@ -1,0 +1,6 @@
+{
+  "name": "Darasimi Portfolio & AI Assistant",
+  "description": "Premium portfolio of Darasimi, an ICT Specialist, Web & Mobile Developer, and Graphic Designer, featuring a custom AI Assistant and interactive booking systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
